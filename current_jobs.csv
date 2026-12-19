@@ -32,7 +32,6 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-932@54.9645405,-1.7105347/tyne-wear/customer-care/pdx-mc-8045e2e3-6c6c-4321-9dff-967b72de1178-98006",1,0,0,0,Tyne & Wear
 "/job-search/restaurant-733@55.7752136,-3.9326737/lanarkshire/overnight-crew-member/pdx-mc-3e9100e3-26f1-4b75-9c9b-f9b4910cfa78-77917",1,0,0,0,Lanarkshire
 "/job-search/restaurant-1244@52.7422253,-2.7201457/shropshire/overnight-crew-member/pdx-mc-3e9100e3-26f1-4b75-9c9b-f9b4910cfa78-81854",1,0,0,0,Shropshire
-"/job-search/restaurant-1693@51.6521879,-3.9899779/swansea/overnight-crew-member/pdx-mc-3e9100e3-26f1-4b75-9c9b-f9b4910cfa78-106323",1,0,0,0,Swansea
 "/job-search/restaurant-595@50.7900699,-1.9030609/dorset/crew-member/pdx-mc-c015c14b-a33d-46df-8eb5-90015a80ac2f-109159",1,0,0,0,Dorset
 "/job-search/restaurant-1527@53.8249135,-0.4448254/east-riding-of-yorkshire/crew-member/pdx-mc-e3a8930d-8e55-4935-99c0-5a20eb0d096c-76340",1,0,0,0,East Riding Of Yorkshire
 "/job-search/restaurant-1769@54.1536405,-0.7744804/malton/trainee-shift-manager/pdx-mc-f14f5940-039a-43d6-ab4f-79776beaffe0-109636",1,0,0,0,Malton
@@ -40,6 +39,7 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1527@53.8249135,-0.4448254/east-riding-of-yorkshire/customer-care/pdx-mc-f38c3e8c-fa82-430b-b635-796abe2a4d2e-76340",1,0,0,0,East Riding Of Yorkshire
 "/job-search/restaurant-1085@54.2385776,-0.4133609/north-yorkshire/crew-member/pdx-mc-04518f2c-c2a9-49b4-8cba-e40b59d1c626-76942",1,0,0,0,North Yorkshire
 "/job-search/restaurant-1085@54.2385776,-0.4133609/north-yorkshire/overnight-crew-member/pdx-mc-ee0cf87f-eb50-48e8-9ba7-a743e93aca83-76942",1,0,0,0,North Yorkshire
+"/job-search/restaurant-774@54.5849162,-1.5634105/county-durham/crew-member/pdx-mc-896177b0-e951-40a3-82a4-68a24793485e-76341",1,0,0,0,County Durham
 "/job-search/restaurant-761@54.5908625,-1.3505206/teesside/crew-member/pdx-mc-896177b0-e951-40a3-82a4-68a24793485e-109355",1,0,0,0,Teesside
 "/job-search/restaurant-761@54.5908625,-1.3505206/teesside/customer-care/pdx-mc-9f497aeb-52ff-4912-ac85-a4b8ea1822ed-109355",1,0,0,0,Teesside
 "/job-search/restaurant-1453@54.5391414,-1.5550792/county-durham/maintenance-person/pdx-mc-c7e5b616-9c35-4ae7-a9f6-0e981bc9ea42-77728",1,0,0,0,County Durham
@@ -83,11 +83,9 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-107@53.78942,-2.2410949/lancashire/customer-care/pdx-mc-bc374422-8838-4bc3-9658-483f299fa9f5-76867",1,0,0,0,Lancashire
 "/job-search/restaurant-1093@54.6624761,-2.7580739/cumbria/customer-care/pdx-mc-bc374422-8838-4bc3-9658-483f299fa9f5-81057",1,0,0,0,Cumbria
 "/job-search/restaurant-217@54.3294444,-2.7469444/cumbria/customer-care/pdx-mc-bc374422-8838-4bc3-9658-483f299fa9f5-81062",1,0,0,0,Cumbria
-"/job-search/restaurant-793@52.25855,-1.1568663/northamptonshire/crew-member/pdx-mc-8cc54c65-5499-4704-a61c-7bab04cceb00-76917",1,0,0,0,Northamptonshire
 "/job-search/restaurant-1167@52.5111943,-0.9410823/leicestershire/crew-member/pdx-mc-8cc54c65-5499-4704-a61c-7bab04cceb00-76923",1,0,0,0,Leicestershire
 "/job-search/restaurant-1593@52.6765097,-0.7359615/rutland/crew-member/pdx-mc-8cc54c65-5499-4704-a61c-7bab04cceb00-76924",1,0,0,0,Rutland
 "/job-search/restaurant-1141@52.5315827,-0.3205307/cambridgeshire/crew-member/pdx-mc-8cc54c65-5499-4704-a61c-7bab04cceb00-80788",1,0,0,0,Cambridgeshire
-"/job-search/restaurant-793@52.25855,-1.1568663/northamptonshire/customer-care/pdx-mc-bdb0a17f-e5fb-440c-aad9-76c3510cad54-76917",1,0,0,0,Northamptonshire
 "/job-search/restaurant-1242@52.3775685,-0.72146/northamptonshire/customer-care/pdx-mc-bdb0a17f-e5fb-440c-aad9-76c3510cad54-76920",1,0,0,0,Northamptonshire
 "/job-search/restaurant-1423@52.4053091,-0.7355018/northamptonshire/customer-care/pdx-mc-bdb0a17f-e5fb-440c-aad9-76c3510cad54-76921",1,0,0,0,Northamptonshire
 "/job-search/restaurant-187@52.398796,-0.7285717/northamptonshire/maintenance-person/pdx-mc-3b3f129c-7b5f-4a6e-bbb6-3517784cfe45-76922",1,0,0,0,Northamptonshire
@@ -530,3 +528,5 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1496@52.9676609,-1.1835842/nottinghamshire/customer-care/pdx-mc-f643504b-6b95-4c3a-85bf-e92292d9af87-124112",1,0,0,0,Nottinghamshire
 "/job-search/restaurant-1496@52.9676609,-1.1835842/nottinghamshire/overnight-crew-member/pdx-mc-d1c398ff-f2ad-426e-9d71-a8a8a8d6da63-124112",1,0,0,0,Nottinghamshire
 "/job-search/restaurant-660@52.2412117,-0.8410863/northamptonshire/crew-member/pdx-mc-a29cbcab-9c5e-4da4-8b55-42b149bb73b8-126088",1,0,0,0,Northamptonshire
+"/job-search/restaurant-851@54.9771882,-1.5757879/tyne-wear/crew-member/pdx-mc-dc31a6c4-d498-4ecf-b535-593cee79d616-126868",1,0,0,0,Tyne & Wear
+"/job-search/restaurant-851@54.9771882,-1.5757879/tyne-wear/maintenance-person/pdx-mc-dd34f90a-2910-4546-b25f-fbcdb6e15a76-126868",1,0,0,0,Tyne & Wear
