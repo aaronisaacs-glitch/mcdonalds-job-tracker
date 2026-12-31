@@ -31,7 +31,6 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1110@52.6025557,-1.188366/leicestershire/maintenance-person/pdx-mc-fc051aa5-3731-4d68-bfee-e7fbabecba5d-77829",1,0,0,0,Leicestershire
 "/job-search/restaurant-9999@51.5878918,-0.164487/london/school-leaver-degree-apprenticeship/pdx-mc-86e269eb-b26b-4059-a636-93a6fbeecbe2-79098",1,1,0,0,London
 "/job-search/restaurant-788@55.8632686,-3.9760258/lanarkshire/customer-care/pdx-mc-6b130cd5-4867-4a97-8478-4952418d5ea6-77761",1,0,0,0,Lanarkshire
-"/job-search/restaurant-984@51.4493489,-2.4994046/avon/customer-care/pdx-mc-6b130cd5-4867-4a97-8478-4952418d5ea6-77775",1,0,0,0,Avon
 "/job-search/restaurant-1110@52.6025557,-1.188366/leicestershire/customer-care/pdx-mc-6b130cd5-4867-4a97-8478-4952418d5ea6-77829",1,0,0,0,Leicestershire
 "/job-search/restaurant-744@51.5330922,-3.3762071/glamorgan/customer-care/pdx-mc-8045e2e3-6c6c-4321-9dff-967b72de1178-77825",1,0,0,0,Glamorgan
 "/job-search/restaurant-1527@53.8249135,-0.4448254/east-riding-of-yorkshire/crew-member/pdx-mc-e3a8930d-8e55-4935-99c0-5a20eb0d096c-76340",1,0,0,0,East Riding Of Yorkshire
@@ -45,12 +44,10 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1735@54.5434239,-1.5715913/county-durham/customer-care/pdx-mc-9f497aeb-52ff-4912-ac85-a4b8ea1822ed-119440",1,0,0,0,County Durham
 "/job-search/restaurant-1453@54.5391414,-1.5550792/county-durham/maintenance-person/pdx-mc-c7e5b616-9c35-4ae7-a9f6-0e981bc9ea42-77728",1,0,0,0,County Durham
 "/job-search/restaurant-1735@54.5434239,-1.5715913/county-durham/maintenance-person/pdx-mc-c7e5b616-9c35-4ae7-a9f6-0e981bc9ea42-119440",1,0,0,0,County Durham
-"/job-search/restaurant-1453@54.5391414,-1.5550792/county-durham/people-manager/pdx-mc-0cea192e-8e1a-4def-9970-174419ee83e4-77728",1,0,0,0,County Durham
 "/job-search/restaurant-1419@53.4510784,-2.7398849/merseyside/crew-member/pdx-mc-ddeb09f6-13a6-4da6-9852-3f354e722a3b-77719",1,0,0,0,Merseyside
 "/job-search/restaurant-1058@53.4704736,-2.5923838/cheshire/crew-member/pdx-mc-ddeb09f6-13a6-4da6-9852-3f354e722a3b-79921",1,0,0,0,Cheshire
 "/job-search/restaurant-1058@53.4704736,-2.5923838/cheshire/customer-care/pdx-mc-3a668be0-0413-4a31-89c8-692aa799d4e6-79921",1,0,0,0,Cheshire
 "/job-search/restaurant-1419@53.4510784,-2.7398849/merseyside/overnight-crew-member/pdx-mc-beb01a6c-b89a-4f70-a4ae-1fe1aa1e9f5f-77719",1,0,0,0,Merseyside
-"/job-search/restaurant-1639@51.9888848,-0.9783769/buckingham/crew-member/pdx-mc-e60f606e-220a-47b1-a55f-38a378a4d2fa-76353",1,0,0,0,Buckingham
 "/job-search/restaurant-1710@51.8206249,-0.7913713/buckinghamshire/crew-member/pdx-mc-e60f606e-220a-47b1-a55f-38a378a4d2fa-109702",1,0,0,0,Buckinghamshire
 "/job-search/restaurant-1710@51.8206249,-0.7913713/buckinghamshire/customer-care/pdx-mc-8c2e54ae-c2aa-43e7-9094-e524e39f8d31-109702",1,0,0,0,Buckinghamshire
 "/job-search/restaurant-2042@50.710519,-3.4747462/devon/crew-member/pdx-mc-c59335c6-6538-4446-89b7-968143da1b2a-107327",1,0,0,0,Devon
@@ -63,10 +60,7 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-994@51.5136645,-3.4962416/bridgend/crew-member/pdx-mc-6fe11689-b50e-4867-858d-bd91b307a97f-77310",1,0,0,0,Bridgend
 "/job-search/restaurant-994@51.5136645,-3.4962416/bridgend/customer-care/pdx-mc-564ee0ae-49f9-49c8-8f34-6a71571ea671-77310",1,0,0,0,Bridgend
 "/job-search/restaurant-1241@51.6693434,-3.1936068/glamorgan/overnight-crew-member/pdx-mc-3cca6655-dfc8-4b76-89bd-55267f5fbf2e-77309",1,0,0,0,Glamorgan
-"/job-search/restaurant-718@51.5889453,-3.2103341/glamorgan/overnight-crew-member/pdx-mc-3cca6655-dfc8-4b76-89bd-55267f5fbf2e-77312",1,0,0,0,Glamorgan
 "/job-search/restaurant-1241@51.6693434,-3.1936068/glamorgan/crew-member/pdx-mc-93306e5e-1f51-434e-acb3-0a362ee5abfc-77309",1,0,0,0,Glamorgan
-"/job-search/restaurant-321@53.5490927,-2.1998829/greater-manchester/customer-care/pdx-mc-6bfce9f5-7d58-4c67-a221-ce03ea401602-76829",1,0,0,0,Greater Manchester
-"/job-search/restaurant-1245@53.4846918,-2.1960191/greater-manchester/crew-member/pdx-mc-a861e444-2048-486a-96de-f73c845bdc34-76834",1,0,0,0,Greater Manchester
 "/job-search/restaurant-321@53.5490927,-2.1998829/greater-manchester/customer-care/pdx-mc-c81c4ab4-b9c3-4020-af09-79600b90fb1d-76829",1,0,0,0,Greater Manchester
 "/job-search/restaurant-825@51.7668369,0.4757762/essex/crew-member/pdx-mc-530759f5-22c0-4123-98bd-b7a98593e027-76838",1,0,0,0,Essex
 "/job-search/restaurant-1154@53.2793824,-3.2837201/flintshire/crew-member/pdx-mc-a35eef54-533b-4e97-b45e-cbf0d726f1cb-76849",1,0,0,0,Flintshire
@@ -86,7 +80,6 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1093@54.6624761,-2.7580739/cumbria/customer-care/pdx-mc-bc374422-8838-4bc3-9658-483f299fa9f5-81057",1,0,0,0,Cumbria
 "/job-search/restaurant-217@54.3294444,-2.7469444/cumbria/customer-care/pdx-mc-bc374422-8838-4bc3-9658-483f299fa9f5-81062",1,0,0,0,Cumbria
 "/job-search/restaurant-1679@55.010762,-1.449138/north-sheilds/crew-member/pdx-mc-1805d818-f5aa-4e27-9e14-c140ec7946ad-80057",1,0,0,0,North Sheilds
-"/job-search/restaurant-1276@53.7135982,-2.4813605/lancashire/crew-member/pdx-mc-c1bc05d5-466d-4027-b6ae-9e1f5a28f1ba-118517",1,0,0,0,Lancashire
 "/job-search/restaurant-1167@52.5111943,-0.9410823/leicestershire/crew-member/pdx-mc-8cc54c65-5499-4704-a61c-7bab04cceb00-76923",1,0,0,0,Leicestershire
 "/job-search/restaurant-1593@52.6765097,-0.7359615/rutland/crew-member/pdx-mc-8cc54c65-5499-4704-a61c-7bab04cceb00-76924",1,0,0,0,Rutland
 "/job-search/restaurant-793@52.25855,-1.1568663/northamptonshire/customer-care/pdx-mc-bdb0a17f-e5fb-440c-aad9-76c3510cad54-76917",1,0,0,0,Northamptonshire
@@ -97,7 +90,6 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-187@52.398796,-0.7285717/northamptonshire/maintenance-person/pdx-mc-3b3f129c-7b5f-4a6e-bbb6-3517784cfe45-76922",1,0,0,0,Northamptonshire
 "/job-search/restaurant-1052@52.540435,-0.2567179/cambridgeshire/maintenance-person/pdx-mc-3b3f129c-7b5f-4a6e-bbb6-3517784cfe45-80787",1,0,0,0,Cambridgeshire
 "/job-search/restaurant-543@52.1925157,-0.2982626/bedfordshire/overnight-crew-member/pdx-mc-bd307f1c-bc14-4dea-b753-9f96d7849aaf-76911",1,0,0,0,Bedfordshire
-"/job-search/restaurant-1167@52.5111943,-0.9410823/leicestershire/crew-member/pdx-mc-03e5bc04-ea2e-42ab-beb0-72d982b23785-76923",1,0,0,0,Leicestershire
 "/job-search/restaurant-1242@52.3775685,-0.72146/northamptonshire/customer-care/pdx-mc-57380a9d-4f7f-4c8e-8dfe-a72f3956b782-76920",1,0,0,0,Northamptonshire
 "/job-search/restaurant-1423@52.4053091,-0.7355018/northamptonshire/customer-care/pdx-mc-57380a9d-4f7f-4c8e-8dfe-a72f3956b782-76921",1,0,0,0,Northamptonshire
 "/job-search/restaurant-543@52.1925157,-0.2982626/bedfordshire/overnight-crew-member/pdx-mc-6ce56782-b778-486a-9921-be1523d3d42e-76911",1,0,0,0,Bedfordshire
@@ -116,6 +108,7 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1214@54.5928341,-5.7098965/county-down/customer-care/pdx-mc-60fe4ecf-4d3b-4071-b493-d5fde37db7a9-76955",1,0,0,0,County Down
 "/job-search/restaurant-806@54.7125837,-5.8135943/county-antrim/maintenance-person/pdx-mc-6c5c7ab4-0cb9-40a8-973d-eba4f0344600-76950",1,0,0,0,County Antrim
 "/job-search/restaurant-563@55.1221661,-6.6738699/county-londonderry/crew-member/pdx-mc-36689b3d-dadd-47de-b874-bd5d8222ee65-76968",1,0,0,0,County Londonderry
+"/job-search/restaurant-1539@55.8857754,-3.0845592/edinburgh/crew-member/pdx-mc-3aa8bc6b-7a94-4306-9076-e409f1ccc46f-109160",1,0,0,0,Edinburgh
 "/job-search/restaurant-636@55.9363938,-3.2393529/edinburgh/customer-care/pdx-mc-8bd1df3a-52ac-483e-8f81-d32b02310c5e-76970",1,0,0,0,Edinburgh
 "/job-search/restaurant-1229@55.8852933,-3.1628756/edinburgh/maintenance-person/pdx-mc-2613e105-7798-477f-bf62-a5280563486f-109161",1,0,0,0,Edinburgh
 "/job-search/restaurant-636@55.9363938,-3.2393529/edinburgh/overnight-crew-member/pdx-mc-8b01e427-2c08-4a17-8427-9575477874c0-76970",1,0,0,0,Edinburgh
@@ -253,11 +246,10 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1268@51.55255,0.6092434/essex/maintenance-person/pdx-mc-35d825de-8e8e-4506-b2e4-b55a8f4a67a6-77495",1,0,0,0,Essex
 "/job-search/restaurant-855@51.5754261,0.602608/essex/maintenance-person/pdx-mc-35d825de-8e8e-4506-b2e4-b55a8f4a67a6-77497",1,0,0,0,Essex
 "/job-search/restaurant-628@51.56431,0.5054985/essex/overnight-crew-member/pdx-mc-5e4a51a5-216e-4582-8c9e-0fc516aa0dd9-77496",1,0,0,0,Essex
-"/job-search/restaurant-628@51.56431,0.5054985/essex/customer-care/pdx-mc-c6173c55-dafd-4724-8bc3-3f7dc9b43df7-77496",1,0,0,0,Essex
-"/job-search/restaurant-628@51.56431,0.5054985/essex/overnight-crew-member/pdx-mc-8158d8a1-ffb1-4d29-bc50-246ee1908b3e-77496",1,0,0,0,Essex
 "/job-search/restaurant-1204@54.4494507,-6.3900465/county-armagh/crew-member/pdx-mc-e111aedd-8858-4f44-8743-67ddcb273a5f-77511",1,0,0,0,County Armagh
 "/job-search/restaurant-1204@54.4494507,-6.3900465/county-armagh/customer-care/pdx-mc-9c5bda3a-a1ba-4022-ace2-9f4814003c60-77511",1,0,0,0,County Armagh
 "/job-search/restaurant-881@53.3444652,-1.3560872/south-yorkshire/crew-member/pdx-mc-88c3ab70-f8c3-4fff-a8c7-40d1d6071fe3-77526",1,0,0,0,South Yorkshire
+"/job-search/restaurant-881@53.3444652,-1.3560872/south-yorkshire/maintenance-person/pdx-mc-93566a85-24a4-4386-b9cf-150bdc8b2302-77526",1,0,0,0,South Yorkshire
 "/job-search/restaurant-881@53.3444652,-1.3560872/south-yorkshire/crew-member/pdx-mc-1bb14ba1-f48b-4bc6-aa7c-dbcd81bacf53-77526",1,0,0,0,South Yorkshire
 "/job-search/restaurant-1675@53.3835904,-0.0116918/lincolnshire/customer-care/pdx-mc-4c52c37b-101d-4cc0-941d-95bc8e3d45b2-78161",1,0,0,0,Lincolnshire
 "/job-search/restaurant-977@52.5564017,-1.3753251/leicestershire/customer-care/pdx-mc-9746d67a-bd3f-467d-a895-43f7ac8e7dec-77583",1,0,0,0,Leicestershire
@@ -336,7 +328,6 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-783@54.8655957,-6.2806691/county-antrim/crew-member/pdx-mc-e1303525-7846-4e2e-b5c1-de69796006bb-83427",1,0,0,0,County Antrim
 "/job-search/restaurant-1534@54.7300609,-6.2336217/antrim/customer-care/pdx-mc-fb0455d8-6b76-4f27-8375-b005764b9392-77715",1,0,0,0,Antrim
 "/job-search/restaurant-1534@54.7300609,-6.2336217/antrim/customer-experience-leader/pdx-mc-820d763c-6091-49ba-a68f-501ba2e9f1f1-77715",1,0,0,0,Antrim
-"/job-search/restaurant-1652@54.8509822,-5.8139675/northern-ireland/customer-experience-leader/pdx-mc-820d763c-6091-49ba-a68f-501ba2e9f1f1-77716",1,0,0,0,Northern Ireland
 "/job-search/restaurant-783@54.8655957,-6.2806691/county-antrim/crew-member/pdx-mc-bf3372a2-9f9f-4deb-bf3d-1786bc1b364d-83427",1,0,0,0,County Antrim
 "/job-search/restaurant-474@50.8451106,-0.2487213/west-sussex/crew-member/pdx-mc-b18dd9f5-72e8-44fc-8525-89ca6fff59bb-77718",1,0,0,0,West Sussex
 "/job-search/restaurant-1192@54.5736292,-1.2239766/teesside/crew-member/pdx-mc-f0a0bdd5-7db1-47ff-9521-f885a4181d37-77726",1,0,0,0,Teesside
@@ -344,6 +335,7 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-447@54.5577518,-1.2774417/teesside/crew-member/pdx-mc-f0a0bdd5-7db1-47ff-9521-f885a4181d37-107775",1,0,0,0,Teesside
 "/job-search/restaurant-1425@54.5400644,-1.290228/stockton-on-tees/customer-care/pdx-mc-2f06bbd9-f632-4bcd-a718-5e3cae62eb74-107776",1,0,0,0,Stockton On Tees
 "/job-search/restaurant-1425@54.5400644,-1.290228/stockton-on-tees/crew-member/pdx-mc-ddd322bc-7377-41c0-a034-33bddcc708be-107776",1,0,0,0,Stockton On Tees
+"/job-search/restaurant-735@53.4145428,-2.5279292/cheshire/crew-member/pdx-mc-1f2384f0-f3f7-47e3-b395-8a24b0284697-77730",1,0,0,0,Cheshire
 "/job-search/restaurant-119@51.5227316,-0.7213821/berkshire/customer-care/pdx-mc-3f57f56f-482e-496f-9914-4a747f5cb0c2-115870",1,0,0,0,Berkshire
 "/job-search/restaurant-742@51.4861753,-0.2988638/london/shift-leader/pdx-mc-fd23fe8c-2772-435e-bcad-64d8cdc32480-77732",1,0,0,0,London
 "/job-search/restaurant-48@51.4628913,-0.1678522/london/shift-leader/pdx-mc-fd23fe8c-2772-435e-bcad-64d8cdc32480-109677",1,0,0,0,London
@@ -466,8 +458,9 @@ jd_url,value,full_time,part_time,missing_contract_type,town_city
 "/job-search/restaurant-1311@51.3766737,-0.1290329/london/shift-leader/pdx-mc-d16ace0b-43e5-4e01-aee1-e707ca10956a-123895",1,0,0,0,London
 "/job-search/restaurant-1688@54.978848,-1.567801/newcastle-upon-tyne/overnight-crew-member/pdx-mc-1207a921-09bd-428c-8be1-f6105d371286-126869",1,0,0,0,Newcastle Upon Tyne
 "/job-search/restaurant-1688@54.978848,-1.567801/newcastle-upon-tyne/overnight-crew-member/pdx-mc-acfa6e17-8d0d-499d-928e-c5224def8316-126869",1,0,0,0,Newcastle Upon Tyne
-/job-search/corporate-careers/carrick-on-shannon/manager-construction-reinvestment-north/5415-en-gb,1,0,0,0,Carrick-On-Shannon
+"/job-search/restaurant-1832@53.0992731,-2.4389959/cheshire/crew-member/pdx-mc-2df15195-2d00-481f-8679-b22a16029748-126985",1,0,0,0,Cheshire
 /job-search/corporate-careers/london/supervisor-field-finance/5915-en-gb,1,0,0,0,London
-/job-search/corporate-careers/london/sr-manager-cyber-defense/5108-en-gb,1,0,0,0,London
+/job-search/corporate-careers/carrick-on-shannon/manager-construction-reinvestment-north/5415-en-gb,1,0,0,0,Carrick-On-Shannon
 /job-search/corporate-careers/london/mcdonalds-progressive-young-farmer-programme/5150-en-gb,1,0,0,0,London
+/job-search/corporate-careers/london/sr-manager-cyber-defense/5108-en-gb,1,0,0,0,London
 /job-search/corporate-careers/london/senior-brand-manager-loyalty-partnershipsftc-12-months/5373-en-gb,1,0,0,0,London
